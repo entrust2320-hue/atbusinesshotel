@@ -1,0 +1,27 @@
+# AT비지니스호텔 (https://atbusinesshotel.com)
+# 구글·네이버·빙·다음 검색 로봇 모두 전체 공개
+
+User-agent: *
+Allow: /
+
+# 구글
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+
+# 네이버
+User-agent: Yeti
+Allow: /
+
+# 다음(카카오)
+User-agent: Daum
+Allow: /
+User-agent: Daumoa
+Allow: /
+
+# 빙
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://atbusinesshotel.com/sitemap.xml

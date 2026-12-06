@@ -1,0 +1,19 @@
+{
+  "name": "AT비지니스호텔 (AT Business Hotel)",
+  "short_name": "AT비지니스호텔",
+  "description": "창원 성산구 중앙동, 출장객을 위한 26실 비즈니스호텔",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#121821",
+  "theme_color": "#121821",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
