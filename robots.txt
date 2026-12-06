@@ -25,3 +25,5 @@ User-agent: bingbot
 Allow: /
 
 Sitemap: https://atbusinesshotel.com/sitemap.xml
+
+#DaumWebMasterTool:ca37729e858f88f7f8a7e3a2f1ccd9113a9a87b3e8db83bb7804fa68036f8402:/LuF4reHt4HNqzRw5Ko4bw==
