@@ -1,0 +1,182 @@
+{
+  "hotel": "AT비지니스호텔",
+  "note": "모든 사진은 실제 사진을 보정만 했습니다. 객실 사진이 없는 항목은 비어 있습니다.",
+  "rooms": [
+    {
+      "id": "standard",
+      "name": "스탠다드",
+      "features": "침대 1 + 테이블 · 샤워실",
+      "listPrice": "7만 원",
+      "onlinePriceText": "6만 원대",
+      "cover": "images/rooms/standard/standard-cover.jpg",
+      "coverWebp": "images/rooms/standard/standard-cover.webp",
+      "coverThumb": "images/rooms/standard/standard-cover-thumb.jpg",
+      "photoCount": 1,
+      "images": [
+        {
+          "file": "images/rooms/standard/standard-01.jpg",
+          "webp": "images/rooms/standard/standard-01.webp",
+          "thumb": "images/rooms/standard/standard-01-thumb.jpg",
+          "alt": "스탠다드 객실: 더블침대와 창가 테이블이 있는 객실 전경",
+          "width": 1349,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "deluxe",
+      "name": "디럭스",
+      "features": "침대 1 + 소파 · 욕조",
+      "listPrice": "8만 원",
+      "onlinePriceText": "7만 원대",
+      "cover": "images/rooms/deluxe/deluxe-cover.jpg",
+      "coverWebp": "images/rooms/deluxe/deluxe-cover.webp",
+      "coverThumb": "images/rooms/deluxe/deluxe-cover-thumb.jpg",
+      "photoCount": 3,
+      "images": [
+        {
+          "file": "images/rooms/deluxe/deluxe-01.jpg",
+          "webp": "images/rooms/deluxe/deluxe-01.webp",
+          "thumb": "images/rooms/deluxe/deluxe-01-thumb.jpg",
+          "alt": "디럭스 객실: 침대와 소파, 낮은 테이블이 있는 객실",
+          "width": 1350,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/deluxe/deluxe-02.jpg",
+          "webp": "images/rooms/deluxe/deluxe-02.webp",
+          "thumb": "images/rooms/deluxe/deluxe-02-thumb.jpg",
+          "alt": "디럭스 객실: 창가 소파와 테이블, 침대 일부",
+          "width": 1349,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/deluxe/deluxe-03.jpg",
+          "webp": "images/rooms/deluxe/deluxe-03.webp",
+          "thumb": "images/rooms/deluxe/deluxe-03-thumb.jpg",
+          "alt": "디럭스 객실: 침대와 TV 책상이 있는 객실",
+          "width": 1349,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "twin",
+      "name": "트윈",
+      "features": "침대 2 · 일부 욕조",
+      "listPrice": "9만 원",
+      "onlinePriceText": "8만 원대",
+      "cover": "images/rooms/twin/twin-cover.jpg",
+      "coverWebp": "images/rooms/twin/twin-cover.webp",
+      "coverThumb": "images/rooms/twin/twin-cover-thumb.jpg",
+      "photoCount": 4,
+      "images": [
+        {
+          "file": "images/rooms/twin/twin-01.jpg",
+          "webp": "images/rooms/twin/twin-01.webp",
+          "thumb": "images/rooms/twin/twin-01-thumb.jpg",
+          "alt": "트윈 객실: 침대 두 개와 창가 책상이 있는 객실",
+          "width": 1349,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/twin/twin-02.jpg",
+          "webp": "images/rooms/twin/twin-02.webp",
+          "thumb": "images/rooms/twin/twin-02-thumb.jpg",
+          "alt": "트윈 객실: 침대 두 개와 소파가 있는 객실",
+          "width": 1349,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/twin/twin-03.jpg",
+          "webp": "images/rooms/twin/twin-03.webp",
+          "thumb": "images/rooms/twin/twin-03-thumb.jpg",
+          "alt": "트윈 객실: 침대 두 개와 TV 책상이 있는 객실",
+          "width": 1349,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/twin/twin-04.jpg",
+          "webp": "images/rooms/twin/twin-04.webp",
+          "thumb": "images/rooms/twin/twin-04-thumb.jpg",
+          "alt": "트윈 객실: 침대 두 개가 나란히 놓인 객실",
+          "width": 1349,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "junior-suite",
+      "name": "주니어 스위트",
+      "features": "침대 3 · 욕조",
+      "listPrice": "10만 원",
+      "onlinePriceText": "9~10만 원대",
+      "cover": "images/rooms/junior-suite/junior-suite-cover.jpg",
+      "coverWebp": "images/rooms/junior-suite/junior-suite-cover.webp",
+      "coverThumb": "images/rooms/junior-suite/junior-suite-cover-thumb.jpg",
+      "photoCount": 2,
+      "images": [
+        {
+          "file": "images/rooms/junior-suite/junior-suite-01.jpg",
+          "webp": "images/rooms/junior-suite/junior-suite-01.webp",
+          "thumb": "images/rooms/junior-suite/junior-suite-01-thumb.jpg",
+          "alt": "주니어 스위트: 침대 세 개와 옷장, TV가 있는 넓은 객실",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "file": "images/rooms/junior-suite/junior-suite-02.jpg",
+          "webp": "images/rooms/junior-suite/junior-suite-02.webp",
+          "thumb": "images/rooms/junior-suite/junior-suite-02-thumb.jpg",
+          "alt": "주니어 스위트: 침대 세 개가 나란히 놓인 객실",
+          "width": 1600,
+          "height": 900
+        }
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "file": "images/facilities/corridor/corridor-01.jpg",
+      "webp": "images/facilities/corridor/corridor-01.webp",
+      "thumb": "images/facilities/corridor/corridor-01-thumb.jpg",
+      "category": "corridor",
+      "alt": "객실 복도"
+    },
+    {
+      "file": "images/facilities/amenities/amenities-01.jpg",
+      "webp": "images/facilities/amenities/amenities-01.webp",
+      "thumb": "images/facilities/amenities/amenities-01-thumb.jpg",
+      "category": "amenities",
+      "alt": "객실 비품: 샴푸와 어메니티"
+    }
+  ],
+  "unsorted": [
+    {
+      "file": "images/unsorted/unsorted-01.jpg",
+      "alt": "욕조가 있는 객실 욕실",
+      "reason": "욕조 객실이라는 것만 알 수 있고 디럭스·트윈·스위트 중 어느 객실인지 모름"
+    },
+    {
+      "file": "images/unsorted/unsorted-02.jpg",
+      "alt": "객실의 테이블과 스탠드 조명 장면",
+      "reason": "분위기 컷이라 객실 종류를 알 수 없음"
+    },
+    {
+      "file": "images/unsorted/unsorted-03.jpg",
+      "alt": "베개와 스탠드 조명이 있는 침대 맡 장면",
+      "reason": "분위기 컷이라 객실 종류를 알 수 없음"
+    }
+  ],
+  "missingPhotos": [
+    "외관",
+    "로비",
+    "조식",
+    "24시간 업무 공간",
+    "공유주방",
+    "투숙객 주차장",
+    "셔틀",
+    "짐보관",
+    "반려동물 객실"
+  ]
+}

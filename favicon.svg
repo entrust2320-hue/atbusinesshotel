@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#121821"/>
+  <g transform="translate(17 5) scale(0.75)">
+    <path d="M6 2h28a4 4 0 0 1 4 4v38l-10 10H12L2 44V6a4 4 0 0 1 4-4Z" transform="scale(1.03)" fill="#e3a857"/>
+    <circle cx="20.6" cy="13.4" r="3.8" fill="#121821"/>
+    <text x="20.6" y="40" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="16" fill="#121821">AT</text>
+  </g>
+</svg>
