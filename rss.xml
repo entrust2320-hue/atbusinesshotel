@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 네이버 서치어드바이저 'RSS 제출'용. 새 소식(요금·이벤트)이 생기면 item 을 위에 하나씩 추가하세요. -->
+<rss version="2.0">
+  <channel>
+    <title>AT비지니스호텔</title>
+    <link>https://atbusinesshotel.com/</link>
+    <description>창원 성산구 중앙동 26실 비즈니스호텔. 무료 주차, 세탁 무료, 공항·터미널 픽업, 조식, 24시간 비즈니스 공간. 장기·법인 우대.</description>
+    <language>ko</language>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>AT비지니스호텔 | 창원 성산구 비즈니스호텔 · 무료주차 · 세탁 무료</title>
+      <link>https://atbusinesshotel.com/</link>
+      <guid>https://atbusinesshotel.com/</guid>
+      <description>창원산단·LG전자 출장에 맞춘 26실 비즈니스호텔. 스탠다드·디럭스·트윈·주니어 스위트, 무료 주차, 세탁 무료, 공항·터미널 픽업, 조식 1인 5,000원. 예약 0507-1311-6948.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
